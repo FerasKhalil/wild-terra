@@ -109,7 +109,7 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-6">
           <div className="text-center mb-12">
             <p className="text-green-700 font-semibold text-sm tracking-widest uppercase mb-3">
-              Explore Jordan
+              Program 2
             </p>
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
               Popular Destinations
